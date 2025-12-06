@@ -1,0 +1,55 @@
+* {
+  box-sizing: border-box;
+}
+
+/* * {
+  outline: 1px solid grey;
+} */
+
+h3 {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 700;
+  font-size: 12px;
+  color: white;
+  margin-top: 10px;
+}
+
+body {
+  background-color: black;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.carroussel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: scroll;
+}
+/* Hide scrollbar for Chrome, Safari and Opera */
+.carroussel::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.carroussel {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+img {
+  width: 200px;
+  aspect-ratio: 2/1;
+  object-fit: cover;
+  object-position: center;
+}
